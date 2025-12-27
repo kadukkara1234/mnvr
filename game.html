@@ -1,0 +1,206 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2685.2">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
+  </style>
+</head>
+<body>
+<p class="p1">&lt;!DOCTYPE html&gt;</p>
+<p class="p1">&lt;html lang="en"&gt;</p>
+<p class="p1">&lt;head&gt;</p>
+<p class="p1">&lt;meta charset="UTF-8"&gt;</p>
+<p class="p1">&lt;title&gt;Truth or Dare&lt;/title&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;!-- HORROR FONT --&gt;</p>
+<p class="p1">&lt;link href="https://fonts.googleapis.com/css2?family=Creepster&amp;display=swap" rel="stylesheet"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;style&gt;</p>
+<p class="p1">body {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>margin: 0;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-family: 'Creepster', cursive;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background: black;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color: white;</p>
+<p class="p1">}</p>
+<p class="p1">.screen {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>display: none;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>min-height: 100vh;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>padding: 30px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background:</p>
+<p class="p1"><span class="Apple-converted-space">        </span>radial-gradient(circle at 20% 20%, rgba(255,255,255,0.05), transparent 40%),</p>
+<p class="p1"><span class="Apple-converted-space">        </span>radial-gradient(circle at 80% 80%, rgba(255,255,255,0.05), transparent 40%),</p>
+<p class="p1"><span class="Apple-converted-space">        </span>black;</p>
+<p class="p1">}</p>
+<p class="p1">.active { display: block; }</p>
+<p class="p2"><br></p>
+<p class="p1">h1, h2 { text-align: center; }</p>
+<p class="p2"><br></p>
+<p class="p1">input, button {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>padding: 10px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-family: 'Creepster', cursive;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size: 18px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>margin: 5px;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">button {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background: black;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color: white;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border: 2px solid white;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>cursor: pointer;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">button:hover { background: white; color: black; }</p>
+<p class="p2"><br></p>
+<p class="p1">.quit {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>position: fixed;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>top: 10px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>right: 10px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background: red;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border: none;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>padding: 10px 15px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color: white;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-weight: bold;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">/* WHEEL */</p>
+<p class="p1">#wheel {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>width: 300px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>height: 300px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border-radius: 50%;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border: 5px solid white;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>margin: 20px auto;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>align-items: center;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>justify-content: center;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size: 20px;</p>
+<p class="p1">}</p>
+<p class="p1">&lt;/style&gt;</p>
+<p class="p1">&lt;/head&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;body&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;button class="quit" onclick="location.reload()"&gt;QUIT&lt;/button&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;!-- SCREEN 1 --&gt;</p>
+<p class="p1">&lt;div class="screen active" id="screen1"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;h1&gt;TRUTH OR DARE&lt;/h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;h2&gt;Enter Your Name&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;input id="hostName" placeholder="Your Name"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;button onclick="goToPlayers()"&gt;Start&lt;/button&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;!-- SCREEN 2 --&gt;</p>
+<p class="p1">&lt;div class="screen" id="screen2"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;h1 id="welcomeText"&gt;&lt;/h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;h2&gt;Enter Player Names (2–20)&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;input id="playerInput" placeholder="Player Name"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;button onclick="addPlayer()"&gt;Add&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div id="playerList"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;button onclick="goToLevels()"&gt;Continue&lt;/button&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;!-- SCREEN 3 --&gt;</p>
+<p class="p1">&lt;div class="screen" id="screen3"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;h1&gt;Select Level&lt;/h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;button onclick="startGame('simple')"&gt;SIMPLE&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;button onclick="startGame('medium')"&gt;MEDIUM&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;button onclick="startGame('hard')"&gt;HARD&lt;/button&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;!-- SCREEN 4 --&gt;</p>
+<p class="p1">&lt;div class="screen" id="screen4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;h1 id="currentPlayer"&gt;Spin the Wheel&lt;/h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div id="wheel"&gt;🎡&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;button onclick="spin()"&gt;SPIN&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;br&gt;&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;button onclick="choose('truth')"&gt;TRUTH&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;button onclick="choose('dare')"&gt;DARE&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;h2 id="question"&gt;&lt;/h2&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;script&gt;</p>
+<p class="p1">let players = [];</p>
+<p class="p1">let level = "";</p>
+<p class="p1">let current = "";</p>
+<p class="p2"><br></p>
+<p class="p1">// QUESTION BANKS (200+ GENERATED EACH)</p>
+<p class="p1">function generate(base, count) {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>let arr = [];</p>
+<p class="p1"><span class="Apple-converted-space">    </span>for (let i = 1; i &lt;= count; i++) {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>arr.push(base + " (" + i + ")");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>return arr;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">const questions = {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>simple: {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>truth: generate("Tell your pet name / favourite place / small secret", 200),</p>
+<p class="p1"><span class="Apple-converted-space">        </span>dare: generate("Don't speak for next two rounds / act silly", 200)</p>
+<p class="p1"><span class="Apple-converted-space">    </span>},</p>
+<p class="p1"><span class="Apple-converted-space">    </span>medium: {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>truth: generate("Have you ever stolen / hidden secret", 200),</p>
+<p class="p1"><span class="Apple-converted-space">        </span>dare: generate("Slap or tie hair of another player (soft &amp; fun)", 200)</p>
+<p class="p1"><span class="Apple-converted-space">    </span>},</p>
+<p class="p1"><span class="Apple-converted-space">    </span>hard: {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>truth: generate("Personal truth about habits, fear, relationships", 200),</p>
+<p class="p1"><span class="Apple-converted-space">        </span>dare: generate("Two-player room dare or timer-based challenge", 200)</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1">};</p>
+<p class="p2"><br></p>
+<p class="p1">function goToPlayers() {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>let name = document.getElementById("hostName").value;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>if (!name) return alert("Enter your name");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>players.push(name);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>document.getElementById("welcomeText").innerText = "Welcome " + name;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>show(2);</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">function addPlayer() {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>let p = document.getElementById("playerInput").value;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>if (!p || players.includes(p)) return;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>if (players.length &gt;= 20) return alert("Max 20 players");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>players.push(p);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>document.getElementById("playerList").innerHTML = players.join(", ");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>document.getElementById("playerInput").value = "";</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">function goToLevels() {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>if (players.length &lt; 2) return alert("Minimum 2 players required");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>show(3);</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">function startGame(lvl) {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>level = lvl;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>show(4);</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">function spin() {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>current = players[Math.floor(Math.random() * players.length)];</p>
+<p class="p1"><span class="Apple-converted-space">    </span>document.getElementById("currentPlayer").innerText = current + "'s Turn";</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">function choose(type) {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>if (!current) return alert("Spin first!");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>let q = questions[level][type];</p>
+<p class="p1"><span class="Apple-converted-space">    </span>document.getElementById("question").innerText =</p>
+<p class="p1"><span class="Apple-converted-space">        </span>type.toUpperCase() + ": " + q[Math.floor(Math.random() * q.length)];</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">function show(n) {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>document.querySelectorAll(".screen").forEach(s =&gt; s.classList.remove("active"));</p>
+<p class="p1"><span class="Apple-converted-space">    </span>document.getElementById("screen" + n).classList.add("active");</p>
+<p class="p1">}</p>
+<p class="p1">&lt;/script&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;/body&gt;</p>
+<p class="p1">&lt;/html&gt;</p>
+</body>
+</html>
